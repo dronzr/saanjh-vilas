@@ -4,6 +4,7 @@ import StickyNav from "@/components/hotel/StickyNav";
 import { amenityCategories } from "@/data/amenities";
 import { usePageTitle } from "@/hooks/use-page-title";
 import { SITE_NAME } from "@/config/site";
+import DeveloperCredit from "@/components/hotel/DeveloperCredit";
 
 const fadeUp = { hidden: { opacity: 0, y: 30 }, show: { opacity: 1, y: 0 } };
 const slow = { duration: 0.8, ease: [0.22, 1, 0.36, 1] as const };
@@ -94,6 +95,12 @@ export default function AmenitiesPage() {
           </Link>
         </div>
       </section>
+
+      <footer className="bg-palace pb-10">
+        <div className="royal-container">
+          <DeveloperCredit className="border-t border-border pt-6" />
+        </div>
+      </footer>
     </main>
   );
 }

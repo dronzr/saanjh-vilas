@@ -10,6 +10,7 @@ import { usePageTitle } from "@/hooks/use-page-title";
 import heroImage from "@/assets/palace-hero.jpg";
 import weddingImage from "@/assets/wedding-lawn.jpg";
 import suiteImage from "@/assets/suite.jpg";
+import DeveloperCredit from "@/components/hotel/DeveloperCredit";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 46 },
@@ -337,6 +338,7 @@ function Footer() {
             {contact.whatsappNumber ? <p><a className="text-gold hover:text-foreground" href={whatsappLink(SAMPLE_SITE ? "Hi Deepak, I saw your sample hotel website." : "Hi, I have a question about a stay.")} target="_blank" rel="noreferrer">Message on WhatsApp</a></p> : null}
           </div>
         </div>
+        <DeveloperCredit className="mt-12 border-t border-border pt-6" />
       </div>
     </footer>
   );

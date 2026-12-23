@@ -10,6 +10,7 @@ import StickyNav from "@/components/hotel/StickyNav";
 import { SAMPLE_SITE, SITE_NAME, contact, isValidPhone, maker, todayISO, whatsappLink as buildWhatsappLink } from "@/config/site";
 import { usePageTitle } from "@/hooks/use-page-title";
 import diningImage from "@/assets/palace-hero.jpg";
+import DeveloperCredit from "@/components/hotel/DeveloperCredit";
 
 const reserveSchema = z.object({
   name: z.string().trim().min(2).max(120),
@@ -257,6 +258,9 @@ function RestaurantFooter() {
         <Link to="/" className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-gold transition hover:text-foreground">
           ← Back to estate
         </Link>
+      </div>
+      <div className="royal-container">
+        <DeveloperCredit className="mt-8 border-t border-border pt-6" />
       </div>
     </footer>
   );
